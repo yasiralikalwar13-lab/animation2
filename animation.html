@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: linear-gradient(90deg, red, blue);
+
+        }
+
+        .heading {
+            color: rgb(145, 230, 187);
+            font-size: 18px;
+
+        }
+
+        .box {
+            border: 2px red solid;
+            height: 100px;
+            width: 100px;
+            animation-name: yasir;
+            animation-duration: 5s;
+            animation-delay: 2s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            margin: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(54, 154, 248);
+            color: rgb(216, 253, 7);
+
+
+
+        }
+
+        @keyframes yasir {
+            0% {
+                transform: translateX(0) rotate(0);
+            }
+
+            25% {
+                transform: translateX(150px) rotate(90deg);
+            }
+
+            50% {
+                transform: translateY(150px) rotate(180deg);
+            }
+
+            75% {
+                transform: translateX(-150px) rotate(270deg);
+            }
+
+            100% {
+                transform: translateX(0px) rotate(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="heading">
+        <h1>Saylani IT </h1>
+        <h1>Topic : Animation</h1>
+        <p>This is My First Animation Task</p>
+    </div>
+    <div class="alpha">
+        <div class="cards">
+
+            <div class="box">Box 1</div>
+
+
+            <div class="box">Box 2</div>
+
+
+            <div class="box">Box 3</div>
+
+        </div>
+
+    </div>
+</body>
+
+</html>

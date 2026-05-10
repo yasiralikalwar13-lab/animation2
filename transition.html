@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition task</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: linear-gradient(90deg, rgba(172, 53, 102, 0.877), rgba(79, 42, 121, 0.712));
+
+        }
+
+        .heading {
+            color: rgb(145, 230, 187);
+            font-size: 18px;
+
+        }
+
+        .box {
+            border: 2px red solid;
+            height: 100px;
+            width: 100px;
+            transition: height width;
+            transition-duration: 2s;
+            transition-timing-function: ease;
+            margin: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(54, 154, 248);
+            color: rgb(216, 253, 7);
+
+
+
+        }
+
+        .box:hover {
+            height: 150px;
+            width: 200px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <div class="heading">
+        <h1>Saylani IT </h1>
+        <h1>Topic : Transition</h1>
+        <p>This is My First Transition Task</p>
+    </div>
+    <div class="alpha">
+        <div class="cards">
+
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+
+        </div>
+
+    </div>
+</body>
+
+</html>
